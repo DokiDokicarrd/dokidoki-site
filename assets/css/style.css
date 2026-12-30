@@ -130,37 +130,68 @@ h2 {
     margin: 30px auto;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
+    gap: 18px;
 }
 
 .girl {
-    min-height: 145px;
+    padding: 12px;
+    min-width: 0;
     border: 2px solid #efb4ce;
-    border-radius: 15px;
+    border-radius: 18px;
     background: #fffafd;
     color: #80536c;
     font: inherit;
     cursor: pointer;
-    transition: .2s;
+    overflow: hidden;
+    transition: .25s ease;
 }
 
 .girl:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 18px #d88bad44;
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px #d88bad55;
 }
 
-.girl span, .girl strong, .girl small {
+.girl img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    object-position: center;
+    background: #fff4f8;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.girl strong, .girl small {
     display: block;
 }
 
-.girl span { font-size: 28px; }
-.girl strong { font-size: 21px; }
-.girl small { margin-top: 5px; }
+.girl strong {
+    font-size: 22px;
+}
+
+.girl small {
+    margin-top: 5px;
+}
 
 .sayori { background: #fff0f0; }
 .natsuki { background: #fff0f7; }
 .yuri { background: #f7f0ff; }
 .monika { background: #fff8e9; }
+
+.monika:hover {
+    border-color: #d94b79;
+    box-shadow: 0 0 18px #d94b7966;
+}
+
+@media (max-width: 500px) {
+    .girls { grid-template-columns: 1fr 1fr; gap: 9px; }
+    .girl { padding: 8px; }
+    .girl img { height: 155px; }
+    .girl strong { font-size: 18px; }
+    .girl small { font-size: 12px; }
+    nav { gap: 13px; }
+}
 
 .girl-message {
     max-width: 500px;
